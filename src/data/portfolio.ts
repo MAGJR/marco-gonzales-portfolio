@@ -7,6 +7,7 @@ export const profile = {
     "Trabalho principalmente com Node.js e TypeScript, da definição da arquitetura à implementação de APIs, integrações e processamento assíncrono. Também desenvolvo em C#/.NET e React.",
   github: "https://github.com/MAGJR",
   linkedin: "https://www.linkedin.com/in/marco-antonio-gonzales-junior-25b145218/",
+  email: "junin15z33@gmail.com",
 };
 
 export const projects: Project[] = [

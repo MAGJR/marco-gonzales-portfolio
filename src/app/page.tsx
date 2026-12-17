@@ -27,7 +27,7 @@ export default function Home() {
           <p className="kicker">{labels.greeting}</p>
           <h1>Marco Gonzales <span>:)</span></h1>
           <p className="hero__intro">{labels.intro}</p>
-          <div className="social-links"><a href={profile.github} target="_blank" rel="noreferrer">GitHub ↗</a><a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+          <div className="social-links"><a href={profile.github} target="_blank" rel="noreferrer">GitHub ↗</a><a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a><a href={`mailto:${profile.email}`}>E-mail ↗</a></div>
         </div>
         <div className="hero__illustration" aria-label="Ilustração de um computador" role="img"><div className="terminal"><span>›_</span></div><i /><i /><i /></div>
       </section>
@@ -59,7 +59,7 @@ export default function Home() {
 
       <section className="contact shell" id="contato">
         <div><p className="kicker">05: próximo passo</p><h2>{labels.contactTitle}</h2><p>{labels.contactText}</p></div>
-        <div className="contact-links"><a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a><a href={profile.github} target="_blank" rel="noreferrer">GitHub ↗</a></div>
+        <div className="contact-links"><a href={`mailto:${profile.email}`}>{profile.email}</a><a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a><a href={profile.github} target="_blank" rel="noreferrer">GitHub ↗</a></div>
       </section>
       <footer className="footer shell"><span>Marco Gonzales :)</span><span>{labels.footer}</span></footer>
     </main>
