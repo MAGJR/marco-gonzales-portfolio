@@ -76,8 +76,8 @@ export function localizedContent(locale: Locale) {
   const localizedProjects = locale === "en" ? projects.map((project) => ({ ...project, ...projectEnglish[project.name] })) : projects;
   const localizedTechnologyGroups = locale === "en" ? technologyGroups.map((group) => ({
     ...group,
-    label: ({ "Backend & dados": "Backend & data", "Frontend & mobile": "Frontend & mobile", "Arquitetura & engenharia": "Architecture & engineering", "Tooling & delivery": "Tooling & delivery" } as Record<string, string>)[group.label] ?? group.label,
-    items: group.items.map((item) => item.name === "Organização de features" ? { ...item, name: "Feature organization" } : item),
+    label: ({ "Backend & dados": "Backend & data", "IA aplicada & agentes": "Applied AI & agents", "Infra & cloud": "Infrastructure & cloud", "Frontend & mobile": "Frontend & mobile", "Arquitetura & engenharia": "Architecture & engineering", "Tooling & delivery": "Tooling & delivery" } as Record<string, string>)[group.label] ?? group.label,
+    items: group.items.map((item) => ({ ...item, name: ({ "Organização de features": "Feature organization", "Bancos vetoriais": "Vector databases", "Políticas de tópicos proibidos": "Forbidden-topic policies" } as Record<string, string>)[item.name] ?? item.name })),
   })) : technologyGroups;
   return { labels, projects: localizedProjects, experiences: locale === "en" ? experienceEnglish : experiences, technologyGroups: localizedTechnologyGroups, platformExperience };
 }

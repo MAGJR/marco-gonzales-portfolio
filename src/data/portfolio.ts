@@ -133,6 +133,9 @@ export const technologyGroups = [
     { name: "Redis", iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" }, { name: "BullMQ", iconUrl: "https://raw.githubusercontent.com/taskforcesh/bullmq/master/docs/assets/bullmq-logo.svg" }, { name: "Hangfire" },
     { name: "SQLite", iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" }, { name: "Socket.IO", iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/socketio/socketio-original.svg" }, { name: "Zod" }, { name: "Argon2id" },
   ] },
+  { label: "IA aplicada & agentes", items: [
+    { name: "RAG" }, { name: "Embeddings" }, { name: "Bancos vetoriais" }, { name: "Fine-tuning" }, { name: "MCP" }, { name: "Graph RAG / Neo4j" }, { name: "AI guardrails" }, { name: "Políticas de tópicos proibidos" }, { name: "n8n" },
+  ] },
   { label: "Infra & cloud", items: [
     { name: "Docker", iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" }, { name: "MinIO" }, { name: "AWS Lambda · lab", iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" }, { name: "AWS S3 · lab", iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" }, { name: "Amazon SQS", iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" },
     { name: "API Gateway" }, { name: "Caching" }, { name: "Queues" },
@@ -146,7 +149,7 @@ export const technologyGroups = [
     { name: "Clean Architecture" }, { name: "DDD" }, { name: "TDD" }, { name: "Saga Pattern" },
   ] },
   { label: "Tooling & delivery", items: [
-    { name: "Git" }, { name: "GitHub" }, { name: "GitHub Actions" }, { name: "CI/CD" },
+    { name: "Git" }, { name: "GitHub" }, { name: "GitHub Actions" }, { name: "CI/CD" }, { name: "Claude Code" }, { name: "OpenAI Codex" }, { name: "Cursor" }, { name: "Z.AI" },
     { name: "Organização de features" },
   ] },
 ];
