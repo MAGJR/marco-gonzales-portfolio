@@ -61,7 +61,7 @@ export default function Home() {
         <div><p className="kicker">05: próximo passo</p><h2>{labels.contactTitle}</h2><p>{labels.contactText}</p></div>
         <div className="contact-links"><a href={`mailto:${profile.email}`}>{profile.email}</a><a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a><a href={profile.github} target="_blank" rel="noreferrer">GitHub ↗</a></div>
       </section>
-      <footer className="footer shell"><span>Marco Gonzales :)</span><a href={`mailto:${profile.email}`}>E-mail ↗</a><span>{labels.footer}</span></footer>
+      <footer className="footer shell"><span>Marco Gonzales :)</span><a href={`mailto:${profile.email}`}>{profile.email}</a><span>{labels.footer}</span></footer>
     </main>
   );
 }
