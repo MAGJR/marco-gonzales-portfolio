@@ -32,8 +32,13 @@ export default function Home() {
         <div className="hero__illustration" aria-label="Ilustração de um computador" role="img"><div className="terminal"><span>›_</span></div><i /><i /><i /></div>
       </section>
 
+      <section className="about section shell" id="sobre">
+        <div className="section-heading"><div><p className="kicker">{labels.aboutKicker}</p><h2>{labels.aboutTitle}</h2></div><span className="section-index">02 / 05</span></div>
+        <div className="about-grid"><p className="about-lead">{labels.aboutLead}</p><div className="about-side"><p>{labels.aboutText}</p><div className="about-traits"><span>curioso</span><span>otimista</span><span>disciplinado</span></div></div></div>
+      </section>
+
       <section className="section shell" id="projetos">
-        <div className="section-heading"><div><p className="kicker">{labels.projectsKicker}</p><h2>{labels.projectsTitle}</h2></div><span className="section-index">02 / 04</span></div>
+        <div className="section-heading"><div><p className="kicker">{labels.projectsKicker}</p><h2>{labels.projectsTitle}</h2></div><span className="section-index">03 / 05</span></div>
         <ProjectsCarousel projects={content.projects} labels={{ previous: labels.previous, next: labels.next, select: labels.selectProject, explore: labels.explore }} />
         <div className="tech-stack" aria-label="Technologies and platforms">
           <div className="tech-stack__heading"><span className="kicker">{labels.stack}</span><span className="tech-stack__note">{labels.stackNote}</span></div>
@@ -48,12 +53,12 @@ export default function Home() {
       </section>
 
       <section className="section section--experience shell" id="experiencia">
-        <div className="section-heading"><div><p className="kicker">{labels.experienceKicker}</p><h2>{labels.experienceTitle}</h2></div><span className="section-index">03 / 04</span></div>
+        <div className="section-heading"><div><p className="kicker">{labels.experienceKicker}</p><h2>{labels.experienceTitle}</h2></div><span className="section-index">04 / 05</span></div>
         <Experience items={content.experiences} />
       </section>
 
       <section className="contact shell" id="contato">
-        <div><p className="kicker">{labels.contactKicker}</p><h2>{labels.contactTitle}</h2><p>{labels.contactText}</p></div>
+        <div><p className="kicker">05: próximo passo</p><h2>{labels.contactTitle}</h2><p>{labels.contactText}</p></div>
         <div className="contact-links"><a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a><a href={profile.github} target="_blank" rel="noreferrer">GitHub ↗</a></div>
       </section>
       <footer className="footer shell"><span>Marco Gonzales :)</span><span>{labels.footer}</span></footer>

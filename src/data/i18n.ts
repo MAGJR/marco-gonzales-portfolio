@@ -7,6 +7,10 @@ export const copy = {
   "pt-BR": {
     greeting: "Oi! Eu sou o",
     intro: "Trabalho principalmente com Node.js e TypeScript, da definição da arquitetura à implementação de APIs, integrações e processamento assíncrono. Também desenvolvo em C#/.NET e React.",
+    aboutKicker: "// além do código",
+    aboutTitle: "Sobre mim",
+    aboutLead: "Nasci e cresci em Mirassol. Minha experiência profissional foi construída principalmente em projetos PJ, onde aprendi a enxergar a necessidade por trás do pedido e transformá-la em uma solução possível, confiável e sustentável.",
+    aboutText: "Sou curioso, otimista e disciplinado. Gosto de entender como as coisas funcionam, encontrar oportunidades de melhoria e acompanhar uma ideia desde o problema até a entrega. Fora da programação, gosto de fazer comida.",
     projectsKicker: "// do meu GitHub e de projetos em equipe",
     projectsTitle: "Projetos pessoais",
     stackNote: "ferramentas que uso para construir e entregar",
@@ -26,6 +30,10 @@ export const copy = {
   en: {
     greeting: "Hi! I’m",
     intro: "I work mainly with Node.js and TypeScript, from architecture decisions to implementing APIs, integrations, and asynchronous processing. I also build with C#/.NET and React.",
+    aboutKicker: "// beyond the code",
+    aboutTitle: "About me",
+    aboutLead: "I was born and raised in Mirassol, Brazil. Most of my professional experience has been built through independent projects, where I learned to look beyond the request, understand the real need, and turn it into a practical, reliable, and sustainable solution.",
+    aboutText: "I’m curious, optimistic, and disciplined. I like understanding how things work, finding opportunities to improve them, and following an idea from the initial problem through delivery. Outside programming, I enjoy cooking.",
     projectsKicker: "// from my GitHub and team projects",
     projectsTitle: "Selected projects",
     stackNote: "tools I use to build and ship",
