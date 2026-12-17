@@ -53,11 +53,13 @@ const projectEnglish: Record<string, Partial<Project>> = {
 };
 
 const experienceEnglish: Experience[] = [
-  { period: "2026 — now", title: "CTO / Software Development", company: "CyriusX", description: "Architecture decisions, technical planning, and collaborative development of MAG and ChronosX." },
-  { period: "2026", title: "MAG · AI Engineer", company: "Corporate product", description: "Internal integrations, custom MCPs, and Stripe flows in a multi-tenant architecture." },
-  { period: "Mar — Nov/2026", title: "ChronosX · Backend & Systems", company: "Web and desktop product", description: "Persistent queue in the Windows agent, offline synchronization, and idempotent upload confirmation." },
-  { period: "2026", title: "Backend Engineer · Mobile", company: "AstroLovers", description: "Architecture and implementation of five Node.js/TypeScript microservices: Core, Feed, Chat, Media, and Notifications." },
-  { period: "2024 — 2025", title: "AI Software Engineer", company: "Loex", description: "Next.js features to create and analyze Google Ads campaigns with AI model integrations." },
+  { period: "2026 — now", title: "CTO / Software Development", company: "CyriusX", description: "Collaborative architecture and development of B2B products, APIs, and distributed services focused on integration, delivery, and reliability." },
+  { period: "2026", title: "MAG · AI Engineer", company: "Corporate product", description: "Node.js/TypeScript/Fastify API with Prisma, PostgreSQL, and Neo4j; Zod validation, JWT/RBAC, auditing, Docker, and isolated runtimes." },
+  { period: "Mar — Nov/2026", title: "ChronosX · Backend & Systems", company: "Web and desktop product", description: "Offline-first Windows ecosystem with Agent Service, .NET/WebView2 and React, local SQLite, ASP.NET Core, EF Core, PostgreSQL, and Hangfire." },
+  { period: "2026", title: "Backend Engineer · Mobile", company: "AstroLovers", description: "Architecture and implementation of five Node.js/TypeScript microservices with Redis/BullMQ, Socket.IO, Docker, MinIO, and Firebase Cloud Messaging." },
+  { period: "2025", title: "Full Stack Developer", company: "Solarfy", description: "Next.js/TypeScript application with Prisma, Neon PostgreSQL, Better Auth, Tailwind, and Radix UI, structured around DDD domains." },
+  { period: "2024 — 2025", title: "AI Software Engineer", company: "Loex", description: "Next.js features for creating and analyzing Google Ads campaigns, integrating AI models through Function Calling and organizing domains with DDD." },
+  { period: "2024 — 2025", title: "Software Architect / Developer", company: "Original Couros", description: "Full-stack Next.js application with a monolithic architecture, DDD, TDD, and SOLID, integrated with Sanity, Bling, and Melhor Envio, using ISR." },
   { period: "2023 — now", title: "Software consulting and development", company: "PJ projects", description: "APIs, external integrations, automations, and digital products focused on reliable backend systems." },
 ];
 
