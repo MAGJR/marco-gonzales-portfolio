@@ -11,6 +11,7 @@ export function Experience({ items }: { items: ExperienceItem[] }) {
             <p className="eyebrow">{item.company}</p>
             <h3>{item.title}</h3>
             <p>{item.description}</p>
+            {item.highlights && <ul className="experience-highlights">{item.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}</ul>}
           </div>
         </article>
       ))}
