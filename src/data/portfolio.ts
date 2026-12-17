@@ -137,7 +137,7 @@ export const technologyGroups = [
     { name: "RAG" }, { name: "Embeddings" }, { name: "Bancos vetoriais" }, { name: "Fine-tuning" }, { name: "MCP" }, { name: "Graph RAG / Neo4j" }, { name: "AI guardrails" }, { name: "Políticas de tópicos proibidos" }, { name: "n8n" },
   ] },
   { label: "Integrações & plataformas", items: [
-    { name: "Meta WhatsApp Cloud API", iconUrl: "https://cdn.simpleicons.org/whatsapp" }, { name: "Stripe", iconUrl: "https://cdn.simpleicons.org/stripe" }, { name: "Mercado Livre", iconUrl: "https://cdn.simpleicons.org/mercadolibre" }, { name: "Mercado Pago", iconUrl: "https://cdn.simpleicons.org/mercadopago" }, { name: "iFood", iconUrl: "https://cdn.simpleicons.org/ifood" },
+    { name: "Meta WhatsApp Cloud API", iconUrl: "https://cdn.simpleicons.org/whatsapp" }, { name: "Stripe", iconUrl: "https://cdn.simpleicons.org/stripe" }, { name: "Mercado Livre", iconUrl: "https://www.mercadolivre.com.br/favicon.ico" }, { name: "Mercado Pago", iconUrl: "https://cdn.simpleicons.org/mercadopago" }, { name: "iFood", iconUrl: "https://cdn.simpleicons.org/ifood" },
   ] },
   { label: "Infra & cloud", items: [
     { name: "Docker", iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" }, { name: "MinIO" }, { name: "AWS Lambda · lab", iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" }, { name: "AWS S3 · lab", iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" }, { name: "Amazon SQS", iconUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" },
